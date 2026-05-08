@@ -41,7 +41,7 @@ These can be adjusted by modifying the `#define` values at the top of `rr.c`.
 ## Requirements
 
 - A Unix-like operating system (Linux, macOS)
-- GCC or any C99-compatible compiler
+- GCC or any C99-compatible compiler.
 
 ---
 
